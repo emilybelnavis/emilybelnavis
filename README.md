@@ -29,8 +29,8 @@ I’m Emily and this is my GitHub
 
 <div align="center">
 
-[![Emily's GitHub stats](https://github-readme-stats.vercel.app/api?username=emilybelnavis&show_icons=true&include_all_commits=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=emilybelnavis&langs_count=5&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Emily's GitHub stats](https://github-stats-extended.vercel.app/api?username=emilybelnavis&show_icons=true&include_all_commits=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=emilybelnavis&langs_count=5&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
